@@ -1,5 +1,5 @@
 def greet():
-    print("Hello, team!")
+    print("Hey there, awesome team! 👋")   # changed
 
 def farewell():
-    print("Goodbye, team!")
+    print("See you later, team! 🚀")        # changed
